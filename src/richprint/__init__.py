@@ -27,7 +27,7 @@ from .exceptions import (
     InvalidRichHeaderError,
 )
 
-__version__ = "1.0.25"
+__version__ = "1.0.26"
 
 __all__ = [
     # Main API
